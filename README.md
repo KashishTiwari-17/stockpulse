@@ -2,7 +2,7 @@
 
 A full-stack paper trading simulator with live WebSocket price streaming, candlestick charting, and built-in **overtrading protection**.
 
-![StockPulse dashboard](docs/screenshot.png)
+![StockPulse dashboard](stockpulse.png)
 
 **Stack:** FastAPI · React 18 · Vite · WebSocket · yfinance · Finnhub · Canvas2D · aiosqlite
 
